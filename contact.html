@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yosef TST | تواصل معي</title>
+    <meta name="description" content="تواصل مع Yosef TST عبر واتساب وفيسبوك أو احصل على استشارة تقنية.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Changa:wght@400;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body data-page="contact">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-title">Yosef TST</span>
+          <span class="brand-tagline">الجيل القادم من ليبيا</span>
+        </a>
+        <nav class="nav" aria-label="التنقل الرئيسي">
+          <a href="index.html" data-link="home">الرئيسية</a>
+          <a href="about.html" data-link="about">نبذة عني</a>
+          <a href="courses.html" data-link="courses">الدورات التعليمية</a>
+          <a href="projects.html" data-link="projects">الأعمال والمشاريع</a>
+          <a href="tech.html" data-link="tech">Tech Hub</a>
+          <a href="contact.html" data-link="contact">تواصل معي</a>
+        </nav>
+        <a class="btn btn-outline header-cta" href="contact.html">تواصل معي</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container page-grid">
+          <div class="page-text reveal">
+            <p class="eyebrow">Contact</p>
+            <h1 class="display">تواصل معي مباشرة</h1>
+            <p class="lead">
+              تواصل سريع عبر القنوات الرسمية أو احجز استشارة تقنية مخصصة تناسب احتياجك.
+            </p>
+            <div class="contact-buttons">
+              <a class="btn btn-primary" href="https://wa.me/2180915166502" target="_blank" rel="noreferrer">تواصل عبر واتساب</a>
+              <a class="btn btn-outline" href="https://facebook.com/YosefTST" target="_blank" rel="noreferrer">صفحتي على Facebook</a>
+              <a class="btn btn-ghost" href="#consult">خذ استشارة تقنية</a>
+            </div>
+          </div>
+          <div class="page-visual reveal">
+            <div class="card">
+              <h3>مسارات الاستشارة</h3>
+              <p>استشارة عملية تساعدك على الانتقال من الفكرة إلى خطة تنفيذ واضحة.</p>
+              <ul class="check-list">
+                <li>تشخيص الاحتياج التقني</li>
+                <li>تصميم مسار تطوير واقعي</li>
+                <li>خطوات تنفيذ قابلة للقياس</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="consult">
+        <div class="container">
+          <div class="section-title">
+            <h2>استشارة تقنية</h2>
+            <span class="en" dir="ltr">Technical Consultation</span>
+          </div>
+          <div class="page-grid">
+            <div class="info-card reveal">
+              <h3>مجالات الاستشارة</h3>
+              <ul class="check-list">
+                <li>الذكاء الاصطناعي</li>
+                <li>الأمن السيبراني</li>
+                <li>البنية التحتية</li>
+                <li>بناء المواقع</li>
+                <li>اختيار الأجهزة والمنصات</li>
+                <li>تحويل الأفكار إلى مشاريع</li>
+              </ul>
+            </div>
+            <div class="form-card reveal">
+              <form class="form-grid" data-wa-number="2180915166502" data-wa-prefix="طلب استشارة تقنية">
+                <div class="form-row">
+                  <div>
+                    <label for="name">الاسم</label>
+                    <input id="name" name="name" type="text" data-label="الاسم" placeholder="اكتب اسمك الكامل" required>
+                  </div>
+                  <div>
+                    <label for="phone">الرقم</label>
+                    <input id="phone" name="phone" type="tel" data-label="الرقم" placeholder="رقم للتواصل" required>
+                  </div>
+                </div>
+                <div>
+                  <label for="topic">مجال الاستشارة</label>
+                  <select id="topic" name="topic" data-label="مجال الاستشارة" required>
+                    <option value="">اختر المجال</option>
+                    <option value="الذكاء الاصطناعي">الذكاء الاصطناعي</option>
+                    <option value="الأمن السيبراني">الأمن السيبراني</option>
+                    <option value="البنية التحتية">البنية التحتية</option>
+                    <option value="بناء المواقع">بناء المواقع</option>
+                    <option value="اختيار الأجهزة والمنصات">اختيار الأجهزة والمنصات</option>
+                    <option value="تحويل الأفكار إلى مشاريع">تحويل الأفكار إلى مشاريع</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="message">سؤالك أو وصف احتياجك</label>
+                  <textarea id="message" name="message" rows="4" data-label="تفاصيل الاستشارة" placeholder="اشرح احتياجك باختصار"></textarea>
+                </div>
+                <button class="btn btn-primary" type="submit">أرسل الطلب عبر واتساب</button>
+                <p class="form-note">سيتم فتح واتساب تلقائيًا مع بياناتك الجاهزة للإرسال.</p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <p class="footer-title">Yosef TST</p>
+          <p class="footer-note">رسالتنا: نقل التكنولوجيا إلى ليبيا عبر تعليم عملي ومشاريع صناعية.</p>
+          <div class="footer-meta">
+            <span class="chip">AI</span>
+            <span class="chip alt">IT</span>
+            <span class="chip accent">Security</span>
+            <span class="chip alt">Cloud</span>
+            <span class="chip">Infrastructure</span>
+          </div>
+        </div>
+        <div class="footer-quote">
+          <p>
+            "نبني جيلًا ليبيًا قادرًا على فهم التكنولوجيا الحديثة وتطبيقها… ليس فقط للاستخدام، بل للابتكار والصناعة."
+          </p>
+          <p class="form-note">اللغة: عربي + English · الهوية: تقنية / علمية / هندسية / مستقبلية.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
